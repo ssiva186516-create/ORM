@@ -1,8 +1,7 @@
 # Ex02 Django ORM Web Application
-## Date: 
-
+## Date:27/11/2026
 ## AIM
-To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
+To develop a Django application to store and retrieve food delivery restaurant data from a food delivery website/database such as Swiggy or Zomato using Object Relational Mapping (ORM).
 
 
 ## ENTITY RELATIONSHIP DIAGRAM
@@ -24,12 +23,35 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+'''
+admin.py
+
+from django.contrib import admin
+from .models import Restaurant, RestaurantAdmin
+
+admin.site.register(Restaurant, RestaurantAdmin)
+
+models.py
+
+from django.db import models
+from django.contrib import admin
+
+class Restaurant(models.Model):
+    rid = models.IntegerField()
+    rname = models.CharField(max_length=100)
+    location = models.CharField(max_length=100)
+    cuisine = models.CharField(max_length=100)
+    rating = models.FloatField()
+
+class RestaurantAdmin(admin.ModelAdmin):
+    list_display = ('rid', 'rname', 'location', 'cuisine', 'rating')
+'''    
 
 
 
 ## OUTPUT
 
-Include the screenshot of your admin page.
+![alt text](<Screenshot 2026-11-27 154516.png>)
 
 
 ## RESULT
