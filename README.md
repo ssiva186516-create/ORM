@@ -23,7 +23,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-'''
+```
 admin.py
 
 from django.contrib import admin
@@ -45,8 +45,7 @@ class Restaurant(models.Model):
 
 class RestaurantAdmin(admin.ModelAdmin):
     list_display = ('rid', 'rname', 'location', 'cuisine', 'rating')
-'''    
-
+```
 
 
 ## OUTPUT
